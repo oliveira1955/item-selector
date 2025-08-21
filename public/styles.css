@@ -1,0 +1,127 @@
+body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  background-color: #1a1a1a; /* Preto escuro */
+  color: #ffffff; /* Branco para texto */
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #2d2d2d; /* Cinza escuro */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  font-size: 24px;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 18px;
+  color: #cccccc; /* Cinza claro */
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  background-color: #3a3a3a; /* Cinza médio */
+  border: 1px solid #555555; /* Borda cinza */
+  border-radius: 6px;
+  min-height: 100px;
+  padding: 10px;
+}
+
+li {
+  padding: 12px;
+  cursor: pointer;
+  background-color: #444444; /* Cinza um pouco mais claro */
+  margin-bottom: 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+li:hover {
+  background-color: #555555; /* Cinza mais claro no hover */
+}
+
+li.selected {
+  background-color: #666666; /* Cinza selecionado */
+  color: #ffffff;
+}
+
+.botoes {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #000000; /* Preto */
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+  background-color: #1a1a1a; /* Preto mais claro no hover */
+}
+
+button:disabled {
+  background-color: #555555; /* Cinza desabilitado */
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.feedback {
+  padding: 12px;
+  border-radius: 4px;
+  text-align: center;
+  display: none;
+}
+
+.feedback.success {
+  background-color: #2e7d32; /* Verde escuro para sucesso */
+  color: #ffffff;
+  display: block;
+}
+
+.feedback.error {
+  background-color: #c62828; /* Vermelho escuro para erro */
+  color: #ffffff;
+  display: block;
+}
+
+input {
+  padding: 10px;
+  width: 100%;
+  background-color: #444444; /* Cinza para input */
+  border: 1px solid #666666;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+input::placeholder {
+  color: #cccccc; /* Cinza claro para placeholder */
+}
+
+input:focus {
+  outline: none;
+  border-color: #ffffff;
+  background-color: #555555;
+}
